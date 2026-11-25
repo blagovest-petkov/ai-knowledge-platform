@@ -217,28 +217,28 @@ Constraints:
 
 ## 2.8 Create `DocumentRepository`
 
-* [ ] Extend Spring Data repository
-* [ ] Verify basic CRUD
+* [x] Extend Spring Data repository
+* [x] Verify basic CRUD
 
 ## 2.9 Create `DocumentChunkRepository`
 
-* [ ] Extend Spring Data repository
-* [ ] Add query methods if necessary
-* [ ] Verify basic CRUD
+* [x] Extend Spring Data repository
+* [x] Add query methods if necessary
+* [x] Verify basic CRUD
 
 ## 2.10 Verify entity relationships
 
-* [ ] Verify document → chunks relationship
-* [ ] Verify cascade behavior
-* [ ] Verify chunk ordering
+* [x] Verify document → chunks relationship
+* [x] Verify cascade behavior
+* [x] Verify chunk ordering
 
 ## 2.11 Database tests
 
-* [ ] Test document persistence
-* [ ] Test chunk persistence
-* [ ] Test document/chunk relationship
-* [ ] Test cascade deletion
-* [ ] Test unique chunk index
+* [x] Test document persistence
+* [x] Test chunk persistence
+* [x] Test document/chunk relationship
+* [x] Test cascade deletion
+* [x] Test unique chunk index
 
 ---
 
