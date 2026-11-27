@@ -248,9 +248,9 @@ Constraints:
 
 Define operations for:
 
-* [ ] Store document
-* [ ] Retrieve document
-* [ ] Delete document
+* [x] Store document
+* [x] Retrieve document
+* [x] Delete document
 
 The business layer must depend on this interface rather than directly on the filesystem.
 

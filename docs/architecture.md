@@ -234,7 +234,7 @@ The storage mechanism is abstracted behind an interface:
 ```java
 public interface DocumentStorage {
 
-    void store(UUID documentId, InputStream content);
+    String store(UUID documentId, InputStream content);
 
     InputStream retrieve(UUID documentId);
 
@@ -253,6 +253,8 @@ LocalDocumentStorage
       ▼
 ./storage/documents/{document-id}.pdf
 ```
+
+`store` returns the storage path (or key), which is persisted as `documents.storage_path`. Storage failures are reported as an unchecked `DocumentStorageException`.
 
 The application should depend on the `DocumentStorage` abstraction rather than directly on the filesystem.
 
@@ -848,5 +850,4 @@ Microservices, asynchronous processing, cloud infrastructure, vector search, and
 
 * [Database Schema](database.md)
 * [API Contract](api.md)
-* [Roadmap](roadmap.md)
 * [Project README](../README.md)
