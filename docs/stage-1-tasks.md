@@ -256,8 +256,8 @@ The business layer must depend on this interface rather than directly on the fil
 
 ## 3.2 Configure storage
 
-* [ ] Add configurable local storage path
-* [ ] Default to something like:
+* [x] Add configurable local storage path
+* [x] Default to something like:
 
 ```text
 ./storage/documents
@@ -265,15 +265,15 @@ The business layer must depend on this interface rather than directly on the fil
 
 ## 3.3 Implement `LocalDocumentStorage`
 
-* [ ] Create implementation
-* [ ] Use Java filesystem APIs
-* [ ] Create storage directory if necessary
+* [x] Create implementation
+* [x] Use Java filesystem APIs
+* [x] Create storage directory if necessary
 
 ## 3.4 Implement document storage
 
-* [ ] Store uploaded PDF
-* [ ] Generate UUID-based storage path
-* [ ] Do not trust the original filename as the storage filename
+* [x] Store uploaded PDF
+* [x] Generate UUID-based storage path
+* [x] Do not trust the original filename as the storage filename
 
 Example:
 
@@ -283,27 +283,27 @@ storage/documents/{document-id}.pdf
 
 ## 3.5 Implement document retrieval
 
-* [ ] Retrieve stored document
-* [ ] Handle missing file
+* [x] Retrieve stored document
+* [x] Handle missing file
 
 ## 3.6 Implement document deletion
 
-* [ ] Delete stored document
-* [ ] Handle already-missing file appropriately
+* [x] Delete stored document
+* [x] Handle already-missing file appropriately
 
 ## 3.7 Storage tests
 
-* [ ] Store file
-* [ ] Retrieve file
-* [ ] Delete file
-* [ ] Handle missing file
-* [ ] Verify UUID-based path
+* [x] Store file
+* [x] Retrieve file
+* [x] Delete file
+* [x] Handle missing file
+* [x] Verify UUID-based path
 
 ## 3.8 Verify UUID-based storage
 
-* [ ] Verify original filename is stored as metadata
-* [ ] Verify physical file uses UUID
-* [ ] Verify files cannot overwrite each other accidentally
+* [x] Verify original filename is stored as metadata
+* [x] Verify physical file uses UUID
+* [x] Verify files cannot overwrite each other accidentally
 
 ---
 

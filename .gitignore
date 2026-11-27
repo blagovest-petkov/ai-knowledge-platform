@@ -72,3 +72,4 @@ application-local.properties
 
 # ===== App runtime data =====
 uploads/
+/storage/

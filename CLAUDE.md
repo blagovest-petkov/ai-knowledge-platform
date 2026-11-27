@@ -62,7 +62,7 @@ Never claim that a check passed without executing it.
 
 - PostgreSQL at `localhost:5432`, database `ai_knowledge_db`, configured in `src/main/resources/application.properties`. The existing `@SpringBootTest` context test also needs this database to be running.
 - The schema is owned entirely by Flyway (`src/main/resources/db/migration`, `V<n>__description.sql`), with `spring.jpa.hibernate.ddl-auto=validate`. Schema changes always go in a new migration; never edit an applied one. JPA entities have to match the migrated schema exactly or startup fails.
-- Uploaded files are written to `file.upload-dir` (`./uploads`).
+- Uploaded files are written to `document.storage.local.directory` (`./storage/documents`) as `{document-id}.pdf`.
 - Config is `application.properties`, even though some docs say `application.yml`.
 
 ## Architecture rules
