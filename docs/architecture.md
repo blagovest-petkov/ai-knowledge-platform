@@ -333,6 +333,17 @@ PdfDocumentTextExtractor
 
 This keeps the Document Service independent from the specific PDF processing library.
 
+Stage 1 uses Apache PDFBox. PDFBox types never leave `PdfDocumentTextExtractor`.
+
+`extract` returns normalized text: line endings are unified, control characters removed, trailing whitespace stripped, runs of blank lines collapsed, and the result trimmed. The returned text is never blank.
+
+Failures are reported as unchecked exceptions:
+
+* `DocumentTextExtractionException`: the document cannot be read (corrupt, not a PDF, password-protected).
+* `NoExtractableTextException` (a subclass): the PDF is readable but contains no usable text, for example a scanned PDF without a text layer.
+
+A PDF without extractable text is treated as a processing failure: no chunks are created and the document is marked `FAILED`.
+
 ---
 
 # Text Chunking

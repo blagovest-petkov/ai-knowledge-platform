@@ -311,14 +311,14 @@ storage/documents/{document-id}.pdf
 
 ## 4.1 Choose PDF library
 
-* [ ] Select PDF text extraction library
-* [ ] Prefer a mature Java library
-* [ ] Keep extraction behind an interface
+* [x] Select PDF text extraction library
+* [x] Prefer a mature Java library
+* [x] Keep extraction behind an interface
 
 ## 4.2 Add PDF dependency
 
-* [ ] Add selected library to Maven
-* [ ] Verify application starts
+* [x] Add selected library to Maven
+* [x] Verify application starts
 
 ## 4.3 Create `DocumentTextExtractor`
 
@@ -328,40 +328,40 @@ Define an abstraction such as:
 extract(file) -> text
 ```
 
-* [ ] Create interface
-* [ ] Keep PDF-specific implementation details outside business logic
+* [x] Create interface
+* [x] Keep PDF-specific implementation details outside business logic
 
 ## 4.4 Implement `PdfDocumentTextExtractor`
 
-* [ ] Read PDF
-* [ ] Extract text
-* [ ] Return normalized text
+* [x] Read PDF
+* [x] Extract text
+* [x] Return normalized text
 
 ## 4.5 Extract text from a real PDF
 
-* [ ] Test with a real PDF
-* [ ] Verify extracted text
-* [ ] Verify multi-page documents
+* [x] Test with a real PDF
+* [x] Verify extracted text
+* [x] Verify multi-page documents
 
 ## 4.6 Handle invalid PDFs
 
-* [ ] Detect unreadable PDFs
-* [ ] Return meaningful application error
+* [x] Detect unreadable PDFs
+* [x] Return meaningful application error
 * [ ] Ensure processing failure is persisted appropriately
 
 ## 4.7 Handle PDFs with no useful text
 
-* [ ] Detect empty extraction
-* [ ] Decide expected behavior
-* [ ] Prevent creation of meaningless chunks
+* [x] Detect empty extraction
+* [x] Decide expected behavior
+* [x] Prevent creation of meaningless chunks
 
 ## 4.8 PDF extraction tests
 
-* [ ] Valid PDF
-* [ ] Multi-page PDF
-* [ ] Invalid PDF
-* [ ] Empty/no-text PDF
-* [ ] Extraction failure
+* [x] Valid PDF
+* [x] Multi-page PDF
+* [x] Invalid PDF
+* [x] Empty/no-text PDF
+* [x] Extraction failure
 
 ---
 
